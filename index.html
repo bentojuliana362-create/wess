@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#5f41de" />
+    <meta name="description" content="Cuide do Nilo, jogue minijogos e colecione Lúmis." />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <title>Mimo — Seu mundo, sua criatura</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <style>.install-button{border:0;border-radius:20px;padding:10px 16px;background:#6549d0;color:#fff;font:800 12px Nunito;cursor:pointer}.install-button[hidden]{display:none}@media(max-width:520px){.install-button{padding:9px 11px}}</style>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand" aria-label="Mimo">
+          <span class="brand-mark"><i></i><i></i></span>
+          <span>Mimo</span>
+        </div>
+        <div class="top-actions">
+          <div class="level-pill"><span>NÍVEL</span><strong id="level">12</strong></div>
+          <button class="coin-pill" id="coinButton" aria-label="Moedas Lúmis"><span class="coin">✦</span><strong id="coins">2.480</strong><b>＋</b></button>
+          <button class="round-btn sound" id="soundButton" aria-label="Ativar ou desativar som">♪</button>
+          <button class="round-btn" id="settingsButton" aria-label="Configurações">⚙</button>
+          <button class="install-button" id="installButton" hidden>Instalar</button>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero-panel">
+          <div class="room" id="room">
+            <div class="window" aria-hidden="true"><span class="cloud c1"></span><span class="cloud c2"></span><span class="hills"></span></div>
+            <div class="shelf"><span class="plant">♣</span><span class="book b1"></span><span class="book b2"></span><span class="vase"></span></div>
+            <div class="lamp"><span></span></div>
+            <div class="rug"></div>
+            <div class="creature-wrap">
+              <div class="speech" id="speech">Que bom te ver! 💜</div>
+              <button class="creature" id="creature" aria-label="Fazer carinho em Nilo">
+                <span class="ear left"></span><span class="ear right"></span>
+                <span class="body-glow"></span>
+                <span class="face"><i class="eye left"></i><i class="eye right"></i><i class="cheek left"></i><i class="cheek right"></i><i class="mouth"></i></span>
+                <span class="belly"></span><span class="foot left"></span><span class="foot right"></span>
+              </button>
+              <div class="shadow"></div>
+              <div class="name-tag"><span>Nilo</span><small>Explorador Lunar</small></div>
+            </div>
+          </div>
+
+          <aside class="care-panel">
+            <div class="care-heading"><div><small>COMO ELE ESTÁ?</small><h1>Cuidar do Nilo</h1></div><span class="mood">Feliz</span></div>
+            <div class="stats">
+              <div class="stat" data-stat="food"><div class="stat-icon food">●</div><div class="stat-copy"><span><b>Fome</b><em id="foodValue">78%</em></span><div class="bar"><i id="foodBar" style="width:78%"></i></div></div></div>
+              <div class="stat" data-stat="energy"><div class="stat-icon energy">ϟ</div><div class="stat-copy"><span><b>Energia</b><em id="energyValue">64%</em></span><div class="bar"><i id="energyBar" style="width:64%"></i></div></div></div>
+              <div class="stat" data-stat="fun"><div class="stat-icon fun">★</div><div class="stat-copy"><span><b>Diversão</b><em id="funValue">92%</em></span><div class="bar"><i id="funBar" style="width:92%"></i></div></div></div>
+              <div class="stat" data-stat="clean"><div class="stat-icon clean">◆</div><div class="stat-copy"><span><b>Higiene</b><em id="cleanValue">55%</em></span><div class="bar"><i id="cleanBar" style="width:55%"></i></div></div></div>
+            </div>
+            <div class="quick-title"><span>AÇÕES RÁPIDAS</span><i></i></div>
+            <div class="quick-actions">
+              <button data-action="food"><span>🍓</span><b>Alimentar</b><small>+20 fome</small></button>
+              <button data-action="clean"><span>🫧</span><b>Dar banho</b><small>+25 higiene</small></button>
+              <button data-action="energy"><span>🌙</span><b>Descansar</b><small>+30 energia</small></button>
+            </div>
+          </aside>
+        </section>
+
+        <section class="games-section">
+          <div class="section-title"><div><span class="eyebrow">HORA DA AVENTURA</span><h2>Escolha um jogo</h2><p>Divirta-se, bata recordes e ganhe Lúmis!</p></div><button class="see-all" id="seeAll">Ver todos <span>→</span></button></div>
+          <div class="games-grid">
+            <article class="game-card purple"><div class="art star-art"><span class="planet"></span><i>✦</i><b>☄</b></div><div class="game-copy"><small>AVENTURA</small><h3>Salto Estelar</h3><p>Pule por planetas e chegue até as estrelas.</p><div><span>🏆 8.420</span><button data-game="Salto Estelar">Jogar <b>›</b></button></div></div></article>
+            <article class="game-card orange"><div class="art fruit-art"><span>🍓</span><i>🍊</i><b>🍐</b></div><div class="game-copy"><small>REFLEXO</small><h3>Chuva de Frutas</h3><p>Pegue as frutas boas antes que o tempo acabe.</p><div><span>🏆 6.150</span><button data-game="Chuva de Frutas">Jogar <b>›</b></button></div></div></article>
+            <article class="game-card blue"><div class="art wave-art"><span></span><i>🏄</i><b>☁</b></div><div class="game-copy"><small>CORRIDA</small><h3>Onda Cósmica</h3><p>Desvie dos obstáculos nessa viagem radical.</p><div><span>🏆 4.780</span><button data-game="Onda Cósmica">Jogar <b>›</b></button></div></div></article>
+          </div>
+        </section>
+      </main>
+      <footer><span>© 2026 Mimo World</span><div><a href="#">Privacidade</a><a href="#">Ajuda</a><a href="#">Para famílias</a></div></footer>
+    </div>
+
+    <div class="modal" id="gameModal" aria-hidden="true"><div class="modal-card"><button class="close" aria-label="Fechar">×</button><span class="modal-icon">✦</span><small>MINIJOGO</small><h2 id="modalTitle">Salto Estelar</h2><p>Toque no botão no momento certo e ganhe o máximo de Lúmis!</p><div class="challenge"><div id="target"></div><button id="playTap">TOCAR!</button></div><strong id="result">Pronto para começar?</strong><button class="start-game" id="startGame">Começar partida</button></div></div>
+    <div class="toast" id="toast"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "Mimo World — Bichinho Virtual",
+  "short_name": "Mimo",
+  "description": "Cuide do Nilo, jogue minijogos e colecione Lúmis.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fbfaff",
+  "theme_color": "#5f41de",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
